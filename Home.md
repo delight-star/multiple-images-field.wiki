@@ -1,1 +1,1 @@
-home
+[[How to use]]
