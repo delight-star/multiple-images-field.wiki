@@ -1,6 +1,6 @@
 # 画像の表示方法
 
-Multiple Images Fieldで設定した画像を表示する場合は、次のコードをテーマテンプレートに記述してください。
+Multiple Images Fieldで設定した画像を表示する場合は、下記のコードをテーマテンプレートに記述してください。
 
 ```php
 if ( function_exists( 'mif_has_image' ) && mif_has_image() ) {
@@ -10,7 +10,7 @@ if ( function_exists( 'mif_has_image' ) && mif_has_image() ) {
 }
 ```
 
-1枚目の画像のみ表示する場合は、次のコードを記述してください。
+1枚目の画像のみ表示する場合は、下記のコードを記述してください。
 
 ```php
 if ( function_exists( 'mif_has_image' ) && mif_has_image() ) {
